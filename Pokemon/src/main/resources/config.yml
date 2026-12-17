@@ -1,0 +1,10 @@
+duracao-segundos: 300
+recarga-pokebola-segundos: 60
+recarga-habilidade-segundos: 30
+vida-extra: 20            # 20 = uma barra inteira (10 coracoes)
+alcance-habilidade: 20
+distancia-teleporte: 12
+dano:
+  gardevoir: 8
+  cinderace: 10
+  greninja: 9

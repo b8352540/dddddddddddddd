@@ -1,0 +1,14 @@
+name: Pokemon
+version: '1.0.0'
+main: me.pokemon.PokemonPlugin
+api-version: '26.3'
+
+commands:
+  pokemon:
+    description: Abre o bau da reliquia pokemon
+    permission: pokemon.usar
+
+permissions:
+  pokemon.usar:
+    description: Permite abrir o /pokemon
+    default: op
